@@ -94,6 +94,8 @@ Agents focused on reviewing pull requests, spotting issues, and suggesting impro
 
 ---
 
+- **[SecLynx](https://seclynx.com)** `Official` — AI-powered security scanning for code, websites, and cloud configurations, with plain-English findings and fix guidance. Freemium.
+
 ## Test Generation
 
 Tools that automatically write, run, and maintain tests.
